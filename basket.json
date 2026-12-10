@@ -1,59 +1,30 @@
 {
  "schema": 1,
- "base_date": "2026-12-03",
- "updated_at": "2026-12-04T06:22:49+09:00",
- "sunny": [
-  {
-   "name": "고등어",
-   "change_pct": -10,
-   "compare": "지난주",
-   "price": 5253,
-   "unit": "1손",
-   "source": "KAMIS"
-  }
- ],
+ "base_date": "2026-12-10",
+ "updated_at": "2026-12-10T19:11:47+09:00",
+ "sunny": [],
  "cloudy": [
   {
-   "name": "양파",
-   "change_pct": 25,
+   "name": "배추",
+   "change_pct": 14,
    "compare": "지난주",
-   "price": 2332,
-   "unit": "1kg",
+   "price": 3089,
+   "unit": "1포기",
    "source": "KAMIS"
   }
  ],
  "items": [
   {
-   "name": "양파",
-   "change_pct": 25,
+   "name": "배추",
+   "change_pct": 14,
    "compare": "지난주",
-   "price": 2332,
-   "unit": "1kg",
-   "source": "KAMIS"
-  },
-  {
-   "name": "오이",
-   "change_pct": 13,
-   "compare": "지난주",
-   "price": 15567,
-   "unit": "10개",
-   "source": "KAMIS"
-  },
-  {
-   "name": "감자",
-   "change_pct": 13,
-   "compare": "지난주",
-   "price": 360,
-   "unit": "100g",
-   "source": "KAMIS"
-  },
-  {
-   "name": "고등어",
-   "change_pct": -10,
-   "compare": "지난주",
-   "price": 5253,
-   "unit": "1손",
+   "price": 3089,
+   "unit": "1포기",
    "source": "KAMIS"
   }
- ]
+ ],
+ "tip": {
+  "text": "환율이 한 달 새 36원 내렸어요. 해외직구 부담이 조금 줄었어요.",
+  "source": "한국은행"
+ }
 }
