@@ -1,30 +1,8 @@
 {
  "schema": 1,
- "base_date": "2026-12-10",
- "updated_at": "2026-12-10T19:11:47+09:00",
+ "base_date": "2026-12-17",
+ "updated_at": "2026-12-17T11:04:01+09:00",
  "sunny": [],
- "cloudy": [
-  {
-   "name": "배추",
-   "change_pct": 14,
-   "compare": "지난주",
-   "price": 3089,
-   "unit": "1포기",
-   "source": "KAMIS"
-  }
- ],
- "items": [
-  {
-   "name": "배추",
-   "change_pct": 14,
-   "compare": "지난주",
-   "price": 3089,
-   "unit": "1포기",
-   "source": "KAMIS"
-  }
- ],
- "tip": {
-  "text": "환율이 한 달 새 36원 내렸어요. 해외직구 부담이 조금 줄었어요.",
-  "source": "한국은행"
- }
+ "cloudy": [],
+ "items": []
 }
