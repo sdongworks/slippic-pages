@@ -1,49 +1,41 @@
 {
  "schema": 1,
- "base_date": "2026-12-23",
- "updated_at": "2026-12-24T11:17:04+09:00",
+ "base_date": "2026-12-30",
+ "updated_at": "2026-12-31T11:13:10+09:00",
  "sunny": [],
  "cloudy": [
   {
-   "name": "오이",
-   "change_pct": 93,
-   "compare": "한 달 전",
-   "price": 26310,
-   "unit": "10개",
+   "name": "상추",
+   "change_pct": 38,
+   "compare": "지난주",
+   "price": 2132,
+   "unit": "100g",
    "source": "KAMIS"
   }
  ],
  "items": [
   {
+   "name": "상추",
+   "change_pct": 38,
+   "compare": "지난주",
+   "price": 2132,
+   "unit": "100g",
+   "source": "KAMIS"
+  },
+  {
    "name": "오이",
-   "change_pct": 93,
-   "compare": "한 달 전",
-   "price": 26310,
+   "change_pct": 24,
+   "compare": "지난주",
+   "price": 32638,
    "unit": "10개",
    "source": "KAMIS"
   },
   {
-   "name": "양파",
-   "change_pct": 42,
-   "compare": "한 달 전",
-   "price": 2502,
-   "unit": "1kg",
-   "source": "KAMIS"
-  },
-  {
-   "name": "배추",
-   "change_pct": 30,
-   "compare": "한 달 전",
-   "price": 3114,
-   "unit": "1포기",
-   "source": "KAMIS"
-  },
-  {
-   "name": "상추",
-   "change_pct": 28,
-   "compare": "한 달 전",
-   "price": 1544,
-   "unit": "100g",
+   "name": "고등어",
+   "change_pct": 20,
+   "compare": "지난주",
+   "price": 6061,
+   "unit": "1손",
    "source": "KAMIS"
   }
  ]
